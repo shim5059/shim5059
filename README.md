@@ -1,16 +1,21 @@
-## refresh
+## 안녕하세요, shim5059입니다 👋
 
-<!--
-**shim5059/shim5059** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+한서대학교 항공컴퓨터공학과에 다니고 있는 학생입니다.
+서버와 데이터를 다루는 **백엔드 개발자**를 목표로 공부하고 있어요.
 
-Here are some ideas to get you started:
+### 🔭 지금 하고 있는 것
+- **중간 지점 모임 장소 서비스** — 친구들 위치를 바탕으로 지하철역 기준 모임 장소를 정해 주는 풀스택 웹 서비스 (진행 중)
+- **[cs-study](https://github.com/shim5059/cs-study)** — 컴퓨터공학 기초 공부 기록
+- **[Discord_chat](https://github.com/shim5059/Discord_chat)** — 디스코드 채팅 관련 개인 프로젝트
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 공부하고 있는 것
+- 데이터베이스 설계 (요구사항 분석, 모델링)
+- 컴퓨터 네트워크
+- 선형대수학 (Jupyter 실습)
+
+### 🎯 목표
+- 탄탄한 기본기를 갖춘 백엔드 개발자
+- 언젠가는 해외에서도 일해 보기
+
+### 📫 연락
+- GitHub: [@shim5059](https://github.com/shim5059)
